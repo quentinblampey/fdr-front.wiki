@@ -1,9 +1,9 @@
 # Purpose
-* Give access to the three main components of the teacher interface (Dashboard.js, Explication.js and Propose.js).
+* Display a list of student.
 
 ## How it works ?
 
-* Just a simple Navbar with three buttons.
+* Just displays a list of [FicheCourte.js]().
 
 ## Where is this component used ?
 
