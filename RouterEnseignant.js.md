@@ -1,14 +1,14 @@
 # Purpose
-* Give access to the three main components of the teacher interface (Dashboard.js, Explication.js and Propose.js).
+* Router of the teacher interface.
 
 ## How it works ?
 
-* Just a simple Navbar with three buttons.
+* Just a simple Router.
 
 ## Where is this component used ?
 
-On the teacher interface, in RouterEnseignant.js.
+In App.js.
 
 ## Which components are in ?
 
-None.
+Every components that concerns the teacher interface.
