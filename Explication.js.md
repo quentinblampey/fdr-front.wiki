@@ -1,5 +1,9 @@
 # Purpose
-1. Display explanation of how the dashboard works.
+1. Display explanations of how the dashboard works.
+
+## How it works ?
+
+Nothing complicated, this is just text and images.
 
 ## Where is this component used ?
 
