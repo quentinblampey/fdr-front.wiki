@@ -9,6 +9,6 @@ Nothing complicated, this is just text and images.
 
 On the teacher Navbar.
 
-## Is composed of
+## Which components are in ?
 
 No other component.
