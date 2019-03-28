@@ -3,7 +3,7 @@
 
 ## How it works ?
 
-* Just displays a list of [FicheCourte.js](https://github.com/QuentinBlampey/fdr-front/wiki/FicheCourte.js).
+* When a user send an answer, it sends it to the back, that updates the user. Then, a new question is answered.
 
 ## Where is this component used ?
 
