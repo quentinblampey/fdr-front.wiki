@@ -1,11 +1,11 @@
 ### Front
 <details open><summary>Components</summary>
  <ul>
-  <details><summary>Student : <a href ="https://github.com/QuentinBlampey/fdr-front/wiki/Chat.js">Go to page</a></summary>
+  <details><summary>Student : <a href ="https://github.com/QuentinBlampey/fdr-front/wiki/Student">Go to page</a></summary>
    <ul>
-      <details><summary>AccueilChat</summary>
+      <details><summary>AccueilChat : <a href ="https://github.com/QuentinBlampey/fdr-front/wiki/AccueilChat">Go to page</a></summary>
        <ul>
-        <details><summary>Chat</summary>
+        <details><summary>Chat : <a href ="https://github.com/QuentinBlampey/fdr-front/wiki/Chat">Go to page</a></summary>
         <ul>
          <a href ="https://github.com/QuentinBlampey/fdr-front/wiki/Chat.js">Chat.js</a><br/>
          <a href ="https://github.com/QuentinBlampey/fdr-front/wiki/MessageChat.js">MessageChat.js</a><br/>
@@ -15,12 +15,12 @@
         <a href ="https://github.com/QuentinBlampey/fdr-front/wiki/Accueil.js">Accueil.js</a><br/>
        </ul>
       </details>
-      <details><summary>Aide</summary>
+      <details><summary>Aide : <a href ="https://github.com/QuentinBlampey/fdr-front/wiki/Aide">Go to page</a></summary>
       <ul>
        <a href ="https://github.com/QuentinBlampey/fdr-front/wiki/Aide.js">Aide.js</a><br/>
       </ul>
       </details>
-      <details><summary>Contrat</summary>
+      <details><summary>Contrat : <a href ="https://github.com/QuentinBlampey/fdr-front/wiki/Contrat">Go to page</a></summary>
       <ul>
        <a href ="https://github.com/QuentinBlampey/fdr-front/wiki/Contrat.js">Contrat.js</a><br/>
        <a href ="https://github.com/QuentinBlampey/fdr-front/wiki/Advice.js">Advice.js</a><br/>
@@ -35,11 +35,11 @@
       <a href ="https://github.com/QuentinBlampey/fdr-front/wiki/Portail.js">Portail.js</a><br/>
    </ul>
   </details>
-  <details><summary>Teacher</summary>
+  <details><summary>Teacher : <a href ="https://github.com/QuentinBlampey/fdr-front/wiki/Teacher">Go to page</a></summary>
   <ul>
-      <details><summary>Dashboard</summary>
+      <details><summary>Dashboard : <a href ="https://github.com/QuentinBlampey/fdr-front/wiki/Dashboard">Go to page</a></summary>
       <ul>
-       <details><summary>Data</summary>
+       <details><summary>Data : <a href ="https://github.com/QuentinBlampey/fdr-front/wiki/Data">Go to page</a></summary>
        <ul>
        <a href ="https://github.com/QuentinBlampey/fdr-front/wiki/Info.js">Info.js</a><br/>
        <a href ="https://github.com/QuentinBlampey/fdr-front/wiki/Profils.js">Profils.js</a><br/>
@@ -47,9 +47,9 @@
        <a href ="https://github.com/QuentinBlampey/fdr-front/wiki/Repartition.js">Repartition.js</a><br/>
        </ul>
        </details>
-       <details><summary>Fiches</summary>
+       <details><summary>Fiches : <a href ="https://github.com/QuentinBlampey/fdr-front/wiki/Fiches">Go to page</a></summary>
        <ul>
-       <details><summary>Detail</summary>
+       <details><summary>Detail : <a href ="https://github.com/QuentinBlampey/fdr-front/wiki/Detail">Go to page</a></summary>
        <ul>
        <a href ="https://github.com/QuentinBlampey/fdr-front/wiki/Engagement.js">Engagement.js</a><br/>
        <a href ="https://github.com/QuentinBlampey/fdr-front/wiki/Fiche.js">Fiche.js</a><br/>
@@ -63,12 +63,12 @@
        <a href ="https://github.com/QuentinBlampey/fdr-front/wiki/Dashboard.js">Dashboard.js</a><br/>
       </ul>
       </details>
-      <details><summary>Guide</summary>
+      <details><summary>Guide : <a href ="https://github.com/QuentinBlampey/fdr-front/wiki/Guide">Go to page</a></summary>
       <ul>
        <a href ="https://github.com/QuentinBlampey/fdr-front/wiki/Explication.js">Explication.js</a><br/>
       </ul>
       </details>
-      <details><summary>RDV</summary>
+      <details><summary>RDV : <a href ="https://github.com/QuentinBlampey/fdr-front/wiki/RDV">Go to page</a></summary>
       <ul>
        <a href ="https://github.com/QuentinBlampey/fdr-front/wiki/Propose.js">Propose.js</a><br/>
       </ul>
