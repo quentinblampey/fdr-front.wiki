@@ -3,12 +3,12 @@
 
 ## How it works ?
 
-* Just displays a list of [FicheCourte.js]().
+* Just displays a list of [FicheCourte.js](https://github.com/QuentinBlampey/fdr-front/wiki/FicheCourte.js).
 
 ## Where is this component used ?
 
-On the teacher interface, in RouterEnseignant.js.
+In the Dashboard.
 
 ## Which components are in ?
 
-None.
+[FicheCourte.js](https://github.com/QuentinBlampey/fdr-front/wiki/FicheCourte.js).
