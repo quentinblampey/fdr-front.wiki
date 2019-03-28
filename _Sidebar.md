@@ -1,7 +1,7 @@
 ### Front
 <details open><summary>Components</summary>
  <ul>
-  <details><summary>Student : <a href ="https://github.com/QuentinBlampey/fdr-front/wiki/Chat.js">See details</a></summary>
+  <details><summary>Student : <a href ="https://github.com/QuentinBlampey/fdr-front/wiki/Chat.js">Go to page</a></summary>
    <ul>
       <details><summary>AccueilChat</summary>
        <ul>
