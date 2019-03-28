@@ -1,14 +1,14 @@
 # Purpose
-* Display a list of student.
+* First page of the student interface. Gives access to the chat.
 
 ## How it works ?
 
-* Just displays a list of [FicheCourte.js](https://github.com/QuentinBlampey/fdr-front/wiki/FicheCourte.js).
+* Just displays a button to access the chat.
 
-## Where is this component used ?
+## Where is this component used ? 
 
-In the Dashboard.
+In the student interface.
 
 ## Which components are in ?
 
-[FicheCourte.js](https://github.com/QuentinBlampey/fdr-front/wiki/FicheCourte.js).
+None.
