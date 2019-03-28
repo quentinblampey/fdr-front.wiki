@@ -36,6 +36,25 @@
    </ul>
   </details>
   <details><summary>Teacher</summary></details>
+  <ul>
+      <details><summary>Dashboard</summary>
+      <ul>
+       <details><summary>Data</summary></details>
+       <details><summary>Fiches</summary></details>
+       <a href ="https://github.com/MariusHull/FDR/wiki/YO">Dashboard.js</a><br/>
+      </ul>
+      </details>
+      <details><summary>Guide</summary></details>
+      <details><summary>RDV</summary></details>
+      <a href ="https://github.com/MariusHull/FDR/wiki/YO">HistoricUpdate.js</a><br/>
+      <a href ="https://github.com/MariusHull/FDR/wiki/YO">Navbar.js</a><br/>
+      <a href ="https://github.com/MariusHull/FDR/wiki/YO">RouterEnseignant.js</a><br/>
+      </ul>
+      </details>
+      <a href ="https://github.com/MariusHull/FDR/wiki/YO">Footer.js</a><br/>
+      Onglets.js<br/>
+      Portail.js<br/>
+   </ul>
   <a href ="https://github.com/MariusHull/FDR/wiki/YO">IE.js</a><br/>
  </ul>
 </details>
