@@ -35,7 +35,7 @@
       Portail.js<br/>
    </ul>
   </details>
-  <details><summary>Teacher</summary></details>
+  <details><summary>Teacher</summary>
   <ul>
       <details><summary>Dashboard</summary>
       <ul>
