@@ -36,6 +36,6 @@
    </ul>
   </details>
   <details><summary>Teacher</summary></details>
-  <details><summary>IE</summary></details>
+  <a href ="https://github.com/MariusHull/FDR/wiki/YO">IE.js</a><br/>
  </ul>
 </details>
