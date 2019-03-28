@@ -1,5 +1,5 @@
 ### Front
-<details><summary>Components</summary>
+<details open><summary>Components</summary>
  <ul>
   <details><summary>Student</summary>
    <ul>
