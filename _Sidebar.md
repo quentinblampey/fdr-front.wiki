@@ -15,10 +15,11 @@
         <a href ="https://github.com/MariusHull/FDR/wiki/YO">Accueil.js</a><br/>
        </ul>
       </details>
-      <details><summary>Aide</summary></details>
+      <details><summary>Aide</summary>
       <ul>
        <a href ="https://github.com/MariusHull/FDR/wiki/YO">Aide.js</a><br/>
       </ul>
+      </details>
       <details><summary>Contrat</summary>
       <ul>
        <a href ="https://github.com/MariusHull/FDR/wiki/YO">Contrat.js</a><br/>
