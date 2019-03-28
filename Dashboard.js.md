@@ -8,7 +8,7 @@
 
 Nothing complicated, this is just text and images.
 
-## Where is this component used ?
+* It
 
 On the teacher interface, accessible from the Navbar.
 
