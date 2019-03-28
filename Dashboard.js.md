@@ -6,7 +6,10 @@
 
 ## How it works ?
 
-* It
+* At first, it loads all users
+* Calculates data that sub components need (such as the number of foreigner student) and send them in their props.
+* Send methods to sub components so this component knows when something changed in a sub component.
+* When a sub component changed (for exemple there is a new filter) is refreshed.
 
 ## Where is this component used ?
 
