@@ -39,8 +39,27 @@
   <ul>
       <details><summary>Dashboard</summary>
       <ul>
-       <details><summary>Data</summary></details>
-       <details><summary>Fiches</summary></details>
+       <details><summary>Data</summary>
+       <ul>
+       <a href ="https://github.com/MariusHull/FDR/wiki/YO">Info.js</a><br/>
+       <a href ="https://github.com/MariusHull/FDR/wiki/YO">Profils.js</a><br/>
+       <a href ="https://github.com/MariusHull/FDR/wiki/YO">RadialChart.js</a><br/>
+       <a href ="https://github.com/MariusHull/FDR/wiki/YO">Repartition.js</a><br/>
+       </ul>
+       </details>
+       <details><summary>Fiches</summary>
+       <ul>
+       <details><summary>Detail</summary>
+       <ul>
+       <a href ="https://github.com/MariusHull/FDR/wiki/YO">Engagement.js</a><br/>
+       <a href ="https://github.com/MariusHull/FDR/wiki/YO">Fiche.js</a><br/>
+       <a href ="https://github.com/MariusHull/FDR/wiki/YO">ScoreChart.js</a><br/>
+       </ul>
+       </details>
+       <a href ="https://github.com/MariusHull/FDR/wiki/YO">FicheCourte.js</a><br/>
+       <a href ="https://github.com/MariusHull/FDR/wiki/YO">Filtered.js</a><br/>
+       </ul>
+       </details>
        <a href ="https://github.com/MariusHull/FDR/wiki/YO">Dashboard.js</a><br/>
       </ul>
       </details>
