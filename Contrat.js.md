@@ -16,9 +16,12 @@ On the student interface, it can be reached by clicking on "contrat" in the top 
 
 Advice.js
 > Used to display the advice of the teacher.
+
 UEs.js
 > Used to display the the list of the UEs the student may pick.
+
 Feedbacks.js
 > Used to enable the student to declare Feedbacks.
+
 Engagements.js
 > Used to display and add meeting reports.
