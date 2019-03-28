@@ -1,5 +1,5 @@
 # Purpose
-* Display a list of student.
+* Display the messages exchanged between the chatbot and a student.
 
 ## How it works ?
 
@@ -7,8 +7,9 @@
 
 ## Where is this component used ?
 
-In the Dashboard.
+In the student interface.
 
 ## Which components are in ?
 
-None.
+MessageChat.js
+> Displays a single message.
