@@ -1,14 +1,13 @@
 # Purpose
-* Run automatic slot assignement after students have chosen between many slots given by a their teacher.
-* Save the indicators of all students (NB : this is executed every 15s).
+* Give access to the three main components of the teacher interface (Dashboard.js, Explication.js and Propose.js).
 
 ## How it works ?
 
-* This is just composed of two buttons that run the back methods.
+* Just a simple Navbar with three buttons.
 
 ## Where is this component used ?
 
-On the teacher interface, accessible using `/enseignant/automation` route only.
+On the teacher interface, in RouterEnseignant.js.
 
 ## Which components are in ?
 
