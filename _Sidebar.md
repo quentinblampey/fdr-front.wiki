@@ -43,7 +43,6 @@
        <ul>
        <a href ="https://github.com/QuentinBlampey/fdr-front/wiki/Info.js">Info.js</a><br/>
        <a href ="https://github.com/QuentinBlampey/fdr-front/wiki/Profils.js">Profils.js</a><br/>
-       <a href ="https://github.com/QuentinBlampey/fdr-front/wiki/RadialChart.js">RadialChart.js</a><br/>
        <a href ="https://github.com/QuentinBlampey/fdr-front/wiki/Repartition.js">Repartition.js</a><br/>
        </ul>
        </details>
