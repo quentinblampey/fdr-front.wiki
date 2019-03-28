@@ -12,7 +12,7 @@
          <a href ="https://github.com/MariusHull/FDR/wiki/YO">Loading.js</a><br/>
         </ul>
         </details>
-        <a href ="https://github.com/MariusHull/FDR/wiki/YO">Aide.js</a><br/>
+        <a href ="https://github.com/MariusHull/FDR/wiki/YO">Accueil.js</a><br/>
        </ul>
       </details>
       <details><summary>Aide</summary></details>
