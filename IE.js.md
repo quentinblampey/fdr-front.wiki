@@ -1,1 +1,1 @@
--
+This page is supposed to warn the users of Internet Explorer that our app doesn't work on this browser.
