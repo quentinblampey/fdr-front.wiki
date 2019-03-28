@@ -63,8 +63,16 @@
        <a href ="https://github.com/MariusHull/FDR/wiki/YO">Dashboard.js</a><br/>
       </ul>
       </details>
-      <details><summary>Guide</summary></details>
-      <details><summary>RDV</summary></details>
+      <details><summary>Guide</summary>
+      <ul>
+       <a href ="https://github.com/MariusHull/FDR/wiki/YO">Explication.js</a><br/>
+      </ul>
+      </details>
+      <details><summary>RDV</summary>
+      <ul>
+       <a href ="https://github.com/MariusHull/FDR/wiki/YO">Propose.js</a><br/>
+      </ul>
+      </details>
       <a href ="https://github.com/MariusHull/FDR/wiki/YO">HistoricUpdate.js</a><br/>
       <a href ="https://github.com/MariusHull/FDR/wiki/YO">Navbar.js</a><br/>
       <a href ="https://github.com/MariusHull/FDR/wiki/YO">RouterEnseignant.js</a><br/>
