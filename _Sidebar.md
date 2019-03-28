@@ -51,9 +51,6 @@
       <a href ="https://github.com/MariusHull/FDR/wiki/YO">RouterEnseignant.js</a><br/>
       </ul>
       </details>
-      <a href ="https://github.com/MariusHull/FDR/wiki/YO">Footer.js</a><br/>
-      Onglets.js<br/>
-      Portail.js<br/>
    </ul>
   <a href ="https://github.com/MariusHull/FDR/wiki/YO">IE.js</a><br/>
  </ul>
