@@ -1,5 +1,5 @@
 # Purpose
-1. Display explanations of how the dashboard works.
+* Display explanations of how the dashboard works.
 
 ## How it works ?
 
