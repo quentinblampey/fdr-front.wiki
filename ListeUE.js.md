@@ -1,1 +1,1 @@
--
+This component is simply used to import the list of UEs.
