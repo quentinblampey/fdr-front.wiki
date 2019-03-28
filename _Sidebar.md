@@ -7,7 +7,7 @@
        <ul>
         <details><summary>Chat</summary>
         <ul>
-         <a href ="https://github.com/MariusHull/FDR/wiki/YO">Chat.js.js</a><br/>
+         <a href ="https://github.com/MariusHull/FDR/wiki/YO">Chat.js</a><br/>
          <a href ="https://github.com/MariusHull/FDR/wiki/YO">MessageChat.js</a><br/>
          <a href ="https://github.com/MariusHull/FDR/wiki/YO">Loading.js</a><br/>
         </ul>
