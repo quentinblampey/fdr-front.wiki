@@ -31,8 +31,8 @@
       </ul>
       </details>
       <a href ="https://github.com/QuentinBlampey/fdr-front/wiki/Footer.js">Footer.js</a><br/>
-      Onglets.js<br/>
-      Portail.js<br/>
+      <a href ="https://github.com/QuentinBlampey/fdr-front/wiki/Onglets.js.js">Onglets.js</a><br/>
+      <a href ="https://github.com/QuentinBlampey/fdr-front/wiki/Portail.js">Portail.js</a><br/>
    </ul>
   </details>
   <details><summary>Teacher</summary>
