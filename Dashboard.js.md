@@ -6,7 +6,7 @@
 
 ## How it works ?
 
-Nothing complicated, this is just text and images.
+* It
 
 ## Where is this component used ?
 
@@ -16,7 +16,9 @@ On the teacher interface, accessible from the Navbar.
 
 Filtered.js
 > Used to display students on the left and right.
+
 Repartition.js
 > Used to show global statistics of the 5 indicators.
+
 RadialChart.js
 > Used to show the percentage of international / artist / ... student.
