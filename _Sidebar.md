@@ -3,8 +3,22 @@
  <ul>
   <details><summary>Student</summary>
    <ul>
-      <details><summary>AccueilChat</summary></details>
+      <details><summary>AccueilChat</summary>
+       <ul>
+        <details><summary>Chat</summary>
+        <ul>
+         <a href ="https://github.com/MariusHull/FDR/wiki/YO">Chat.js.js</a><br/>
+         <a href ="https://github.com/MariusHull/FDR/wiki/YO">MessageChat.js</a><br/>
+         <a href ="https://github.com/MariusHull/FDR/wiki/YO">Loading.js</a><br/>
+        </ul>
+        </details>
+        <a href ="https://github.com/MariusHull/FDR/wiki/YO">Aide.js</a><br/>
+       </ul>
+      </details>
       <details><summary>Aide</summary></details>
+      <ul>
+       <a href ="https://github.com/MariusHull/FDR/wiki/YO">Aide.js</a><br/>
+      </ul>
       <details><summary>Contrat</summary>
       <ul>
        <a href ="https://github.com/MariusHull/FDR/wiki/YO">Contrat.js</a><br/>
